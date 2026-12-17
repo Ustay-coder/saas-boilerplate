@@ -23,3 +23,10 @@ them in with your own, starting with `Board`.
 | Board              | **SaaS Boilerplate**, org `apptension`, project #2                                                                                                                                                                                                                                       |
 | Task orchestrator  | none                                                                                                                                                                                                                                                                                     |
 | Tracker statuses   | `unknown`                                                                                                                                                                                                                                                                                |
+
+<!-- mergegrade:rules -->
+## Code quality (MergeGrade)
+
+Follow the rules in @.mergegrade/ai-rules.md when you write or change TypeScript or JavaScript in this repository.
+To raise a pull request's MergeGrade grade, follow `.claude/skills/mergegrade-fix/SKILL.md`.
+<!-- /mergegrade:rules -->
